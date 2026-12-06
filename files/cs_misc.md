@@ -1,4 +1,8 @@
 # cs_misc
+- [How Amazon CloudFront helped deliver Grand Theft Auto VI to players](https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players/) - Some launches are big. After 13 years of anticipation, Grand Theft Auto VI (GTA VI) was one of the biggest ever, and Amazon CloudFront helped deliver it. When the game unlocked at midnight on November 19, 2026, in Auckland, New Zealand, it ended one of the longest waits in gaming. Over the next 18 hours, […]
+
+- [How hard is it to check for whitespace?](https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace) - A journey through Unicode's whitespace characters and perfect hashing.
+
 - [Bouncy Ball will always bounce back](https://filipfila.wordpress.com/2026/01/25/bouncy-ball-will-always-bounce-back/) - Bouncy Ball. A proper KDE 4 classic. Many hymns of praise have been sung about this lovable desktop extension. Do You Remember the KDE Bouncy Ball Widget? Fear not, OMG! Ubuntu! You will bounce aga…
 
 - [calculator-app](https://chadnauseam.com/coding/random/calculator-app) - calculator-app - Chad Nauseam Home

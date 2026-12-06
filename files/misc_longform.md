@@ -1,4 +1,22 @@
 # misc_longform
+- [So You Want to Fight the Loneliness Epidemic](https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic) - Berkeley lesbians and Christian homeschool moms have a few things in common.
+
+- [After Work, We’ll Have Each Other](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other) - Once you realize what that means, you’ll be giving two cheers for the American work ethic.
+
+- [What Shall I Teach My Son?](https://stevekrouse.com/ends)
+
+- [The cupcake incident](https://michaelnotebook.com/cupcake/?)
+
+- [“Baster”](https://www.newyorker.com/magazine/1996/06/17/baster) - “She thought about the children she never had, lined at the windows of a ghostly school bus, faces pressed against the glass.”
+
+- [Lessons on design and community from Magic: The Gathering](https://edges.ideo.com/posts/lessons-on-design-and-community-from-magic-the-gathering) - Nov 24, 2026 • The gaming juggernaut offers valuable insights for creative disciplines.
+
+- [Book Review: The Seven Principles For Making Marriage Work](https://slatestarcodex.com/2020/02/27/book-review-the-seven-principles-for-making-marriage-work/) - I. John Gottman is a legendary figure, and the legend is told best by John Gottman. He describes wading into the field of marital counseling as a young psychology postdoc, only to find it was a tot…
+
+- [Don’t imagine you’re smarter](https://www.lrb.co.uk/the-paper/v40/n14/neal-ascherson/don-t-imagine-you-re-smarter) - For nearly thirty years, hundreds of thousands of people have been reading their secret police files, the records of...
+
+- [Writing as a thinking tool](https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html)
+
 - [Why Don’t Immigrants Apply for Citizenship?](https://www.americanimmigrationcouncil.org/fact-sheet/why-dont-they-just-get-line/) - There is no line available for undocumented immigrants and the “regular channels” do not include them.
 
 - [More than Mail | The Culture and History of the Japanese Postal System](https://www.japanhousela.com/articles/more-than-mail-culture-history-japanese-postal-system-post-office-box-service-symbol-logo/) - Discover the history and culture of Japan’s postal system, from iconic red postboxes to the 〒 symbol, at JAPAN HOUSE Los Angeles.
@@ -52,8 +70,6 @@
 - [Unsung @ 500: Behind the scenes](https://unsung.aresluna.org/unsung-at-500-behind-the-scenes/) - A blog about software craft and quality
 
 - [My Favorite Database Shirts](https://www.cs.cmu.edu/~pavlo/blog/2016/07/my-favorite-database-shirts.html) - Andy reviews his favorite NoSQL and NewSQL database shirts.
-
-- [The cupcake incident](https://michaelnotebook.com/cupcake/?)
 
 - [Introducing Dashboard Touch, a build-your-own version of Touch ID - Anil Dash](https://anildash.com/2026/08/20/introducing-dashboard-touch/) - A blog about making culture. Since 1999.
 

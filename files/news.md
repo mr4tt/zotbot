@@ -1,4 +1,36 @@
 # news
+- [Gilgo Beach serial killer Rex Heuermann hid his evil, but I spotted the fatal flaw that would bring him to justice | The Independent](https://www.independent.co.uk/news/world/americas/rex-heuermann-gilgo-beach-assistant-donna-sturman-b2997588.html?utm_campaign=liskiller)
+
+- [Application error: a client-side exception has occurred](https://www.bbc.com/news/world-asia-india-58944475)
+
+- [Trafficked, beaten and raped: raids reveal scale of abuse of women in Asia’s cyberscam centres](https://www.theguardian.com/global-development/2026/jun/29/trafficked-beaten-raped-raids-abuse-women-asia-cyberscam-centres) - As tens of thousands are freed, female survivors are increasingly reporting gender-based violence in the compounds, previously thought to hold mainly men
+
+- [The Secret Word Game Bank of America’s CEO Plays With Wall Street](https://www.wsj.com/finance/banking/the-secret-word-game-bank-of-americas-ceo-plays-with-wall-street-987dcbee) - It’s no happenstance that Brian Moynihan regularly jams “gainsay,” “concomitant” and “fantods” into otherwise ordinary sentences in analyst calls.
+
+- [The Armageddon Plan](https://www.theatlantic.com/magazine/archive/2004/03/the-armageddon-plan/302902/) - During the Reagan era Dick Cheney and Donald Rumsfeld were key players in a clandestine program designed to set aside the legal lines of succession and immediately install a new "President" in the event that a nuclear attack killed the country's leaders. The program helps explain the behavior of the Bush Administration on and after 9/11
+
+- [‘13 Years of Anticipation Deserves a Day Off.’ The ‘GTA VI’ Work Blackout Is Here](https://www.wired.com/story/13-years-of-anticipation-deserves-a-day-off-the-gta-vi-work-blackout-is-here/) - From taking sick days and vacation days to gaming at the office, many are going all out to embrace the franchise’s long-awaited release.
+
+- [How a 19-Year-Old Patriots Fan Helped the FBI Catch the Man Who Stole Tom Brady’s $500K Super Bowl Jersey](https://thesportsrush.com/nfl-news-how-a-19-year-old-patriots-fan-helped-the-fbi-catch-the-man-who-stole-tom-bradys-500k-super-bowl-jersey/) - Revisiting the time a reporter managed steal not one, but two of Tom Brady's Super Bowl jerseys and how a 19-year-old fan led the FBI to him
+
+- [America Loves Mahjong. Chinese Americans Hardly Recognize It.](https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html) - American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
+
+- [A.I. Is His Wingman](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) - To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?
+
+- [What’s in Those Drugs at Gas Stations? We Tested Some to Find Out.](https://www.nytimes.com/interactive/2026/11/23/well/gas-station-drugs-vape-weed-kratom-hallucinogens.html) - Inside gas station convenience stores and smoke shops, drugs are for sale — wrapped in candy-colored packaging. Some are not as advertised.
+
+- [A Man in Denver Has Been Throwing Eggs at Waymo Vehicles](https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html) - The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.
+
+- [Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/) - The AI-generated solution of the 167-year-old problem, long considered far out of reach to human mathematicians, caps off the technology’s year-long conquest of math in spectacular fashion
+
+- [Spotted on the D.C. Metro: Trump Staffer Accidentally Reveals Plan for Smithsonian Overhaul](https://www.propublica.org/article/dc-metro-smithsonian-american-history-plan) - The Trump administration has criticized the Smithsonian’s National Museum of American History for promoting “radical activist ideology.” Now, on a crowded Metro car, a staffer has — inadvertently — revealed what may be the White House’s plans.
+
+- [Kyrsten Sinema Sued Under Rare Law for Being a Home-Wrecker | The New Republic](https://newrepublic.com/post/205358/kyrsten-sinema-sued-homewrecker-affair-married-bodyguard?utm_campaign=mrf-tnr-social&utm_source=twitter&utm_medium=social&mrfcid=202611206afb63d3c6cfc47569b73654)
+
+- [Japan’s Suica Penguin Mascot Is Retiring. Fans Are Taking It Hard.](https://www.nytimes.com/2026/11/17/world/asia/japan-penguin-suica-card.html) - The Suica penguin has been a familiar presence on prepaid transit cards for more than 20 years. Its imminent retirement has prompted a wave of nostalgia.
+
+- [2 Psychologists in C.I.A. Interrogations Can Face Trial, Judge Rules](https://www.nytimes.com/2017/07/28/us/cia-interrogations-torture-psychologists.html) - The suit is one of the few attempts to hold people accountable for harm caused by the Central Intelligence Agency’s program in the years after the Sept. 11, 2001, attacks.
+
 - [The Elizabeth Holmes Documentary, Through the Eyes of the Reporter Who Exposed Her](https://www.nytimes.com/2026/10/17/business/theranos-fraud-elizabeth-holmes-documentary.html) - Ms. Holmes handed the makers of “You Can See Everything” — and the rest of the world — a microscope with which to observe and dissect her lies.
 
 - [For these Gen Z California kids, college's hottest club is Costco](https://www.sfgate.com/food/article/uc-costco-clubs-22494687.php) - Students are obsessed with the bulk-buying behemoth.
@@ -30,8 +62,6 @@
 - [NewJeans Contracts Show How K-Pop Keeps Control of its Stars](https://www.nytimes.com/interactive/2026/11/05/world/asia/kpop-newjeans-contract.html) - NewJeans shattered records. Behind the scenes were unusually restrictive contracts, signed when the girls were ages 14 to 17.
 
 - [A ‘Miraculous Transformation’: How Kim Jong-un Fortified North Korea](https://www.nytimes.com/2026/06/08/world/asia/north-korea-kim-jong-un-pandemic-economy.html) - He used the pandemic to ruthlessly tighten his grip on the country. Then he energized its economy by leveraging Russia’s war in Ukraine.
-
-- [The Atlantic](https://www.theatlantic.com/magazine/archive/2004/03/the-armageddon-plan/302902/) - The Atlantic covers news, politics, culture, technology, health, and more, through its articles, podcasts, videos, and flagship magazine.
 
 - [From U.S., the ABC's of Jihad](https://www.washingtonpost.com/archive/politics/2002/03/23/from-us-the-abcs-of-jihad/d079075a-3ed3-4030-9a96-0d48f6355e54/)
 

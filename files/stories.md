@@ -1,4 +1,10 @@
 # stories
+- [Clarkesworld Magazine - Science Fiction & Fantasy](https://clarkesworldmagazine.com/kim_10_25//>
+
+	<meta property=) - Clarkesworld Science Fiction and Fantasy Magazine and Podcast. This page: Wire Mother by Isabel J. Kim
+
+- [I sexually identify as an attack helicopter]()
+
 - [REPRODUCE.md](https://will-keleher.com/fiction/reproduce.md/) - [Short Story] I've been flirting with a botclaw named Warble for 17 days. Their responses are clever, with the sort of wit that requires the same of the reader, but I feel like their substrate bleeds through every slow back-and-forth ping. Their messages feel accreted rather than composed, sedimentary layers of paint exposed…
 
 - [Lily, the Immortal](https://www.uncannymagazine.com/article/lily-the-immortal/) - In Lily’s last vlog, she says she’s not scared of dying. I know it’s a lie because her gaze drifts off camera and she blinks three times, like there’s something in her eyes. Lily was always a bad liar, but I am a very good editor, so her six-point-five million loyal subscribers never have to […]

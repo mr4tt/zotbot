@@ -18,6 +18,10 @@ To view a single category, check the files/ folder.
 - [wikipedia](#wikipedia)
 - [misc](#misc)
 # cs_misc
+- [How Amazon CloudFront helped deliver Grand Theft Auto VI to players](https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players/) - Some launches are big. After 13 years of anticipation, Grand Theft Auto VI (GTA VI) was one of the biggest ever, and Amazon CloudFront helped deliver it. When the game unlocked at midnight on November 19, 2026, in Auckland, New Zealand, it ended one of the longest waits in gaming. Over the next 18 hours, […]
+
+- [How hard is it to check for whitespace?](https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace) - A journey through Unicode's whitespace characters and perfect hashing.
+
 - [Bouncy Ball will always bounce back](https://filipfila.wordpress.com/2026/01/25/bouncy-ball-will-always-bounce-back/) - Bouncy Ball. A proper KDE 4 classic. Many hymns of praise have been sung about this lovable desktop extension. Do You Remember the KDE Bouncy Ball Widget? Fear not, OMG! Ubuntu! You will bounce aga…
 
 - [calculator-app](https://chadnauseam.com/coding/random/calculator-app) - calculator-app - Chad Nauseam Home
@@ -274,6 +278,24 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
+- [So You Want to Fight the Loneliness Epidemic](https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic) - Berkeley lesbians and Christian homeschool moms have a few things in common.
+
+- [After Work, We’ll Have Each Other](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other) - Once you realize what that means, you’ll be giving two cheers for the American work ethic.
+
+- [What Shall I Teach My Son?](https://stevekrouse.com/ends)
+
+- [The cupcake incident](https://michaelnotebook.com/cupcake/?)
+
+- [“Baster”](https://www.newyorker.com/magazine/1996/06/17/baster) - “She thought about the children she never had, lined at the windows of a ghostly school bus, faces pressed against the glass.”
+
+- [Lessons on design and community from Magic: The Gathering](https://edges.ideo.com/posts/lessons-on-design-and-community-from-magic-the-gathering) - Nov 24, 2026 • The gaming juggernaut offers valuable insights for creative disciplines.
+
+- [Book Review: The Seven Principles For Making Marriage Work](https://slatestarcodex.com/2020/02/27/book-review-the-seven-principles-for-making-marriage-work/) - I. John Gottman is a legendary figure, and the legend is told best by John Gottman. He describes wading into the field of marital counseling as a young psychology postdoc, only to find it was a tot…
+
+- [Don’t imagine you’re smarter](https://www.lrb.co.uk/the-paper/v40/n14/neal-ascherson/don-t-imagine-you-re-smarter) - For nearly thirty years, hundreds of thousands of people have been reading their secret police files, the records of...
+
+- [Writing as a thinking tool](https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html)
+
 - [Why Don’t Immigrants Apply for Citizenship?](https://www.americanimmigrationcouncil.org/fact-sheet/why-dont-they-just-get-line/) - There is no line available for undocumented immigrants and the “regular channels” do not include them.
 
 - [More than Mail | The Culture and History of the Japanese Postal System](https://www.japanhousela.com/articles/more-than-mail-culture-history-japanese-postal-system-post-office-box-service-symbol-logo/) - Discover the history and culture of Japan’s postal system, from iconic red postboxes to the 〒 symbol, at JAPAN HOUSE Los Angeles.
@@ -327,8 +349,6 @@ To view a single category, check the files/ folder.
 - [Unsung @ 500: Behind the scenes](https://unsung.aresluna.org/unsung-at-500-behind-the-scenes/) - A blog about software craft and quality
 
 - [My Favorite Database Shirts](https://www.cs.cmu.edu/~pavlo/blog/2016/07/my-favorite-database-shirts.html) - Andy reviews his favorite NoSQL and NewSQL database shirts.
-
-- [The cupcake incident](https://michaelnotebook.com/cupcake/?)
 
 - [Introducing Dashboard Touch, a build-your-own version of Touch ID - Anil Dash](https://anildash.com/2026/08/20/introducing-dashboard-touch/) - A blog about making culture. Since 1999.
 
@@ -944,6 +964,10 @@ To view a single category, check the files/ folder.
 # videos
 - [Why Amtrak’s long-distance trains even exist](https://www.youtube.com/watch?v=784ZfG4LS04)
 
+- [The Art Of Breaking Character (Ricky Gervais, Stephen Merchant, Ian McKellen) - Extras](https://www.youtube.com/watch?v=lWM4xiEbmgo)
+
+- [airplanes - klang amv](https://www.youtube.com/watch?v=EplPwE0SGnc)
+
 - [Cars are surveillance devices. Here's the proof.](https://www.youtube.com/watch?v=J7oTWytFCmE)
 
 - [The Art of Delayed Gratification](https://youtube.com/watch?v=7aSE-aIPyGo)
@@ -1196,13 +1220,15 @@ To view a single category, check the files/ folder.
 - [https://twitter.com/zachsilberberg/status/1588731953150275584?s=20](https://twitter.com/zachsilberberg/status/1588731953150275584?s=20)
 
 # general_resources
+- [The cupcake incident](https://michaelnotebook.com/cupcake/?)
+
+- [A Recipe for Good Engineering Presentations](https://www.scs.stanford.edu/~dm/blog/talk-recipe.html)
+
 - [nowhere · an entire website encoded in a URL](https://hostednowhere.com) - Nowhere encodes an entire website into a URL. The content lives in the link itself and is never stored on a server. Hosted nowhere, present everywhere.
 
 - [Maybe you should learn something](https://www.marginalia.nu/log/a_135_learn/) - You can learn new things. Pixel art, touch typing, 3d modelling, music, calligraphy, wood working, knitting, a language. Whatever is practical and calls to you, you can learn. In the long term, learning new things is fun and makes life richer in ways you can’t even imagine, and it’s a time investment that will pay dividends for life as these skills ...
 
 - [Late Night Souped-Up Ramen | J. Kenji López-Alt](https://frienji.kenjilopezalt.com/posts/late-night-up-169276047) - Late Night Souped-Up Ramen  by J. Kenji López-Alt on Patreon. Join J. Kenji López-Alt's community for exclusive content and updates.
-
-- [The cupcake incident](https://michaelnotebook.com/cupcake/?)
 
 - [ProtonDB](https://www.protondb.com/)
 
@@ -1470,9 +1496,9 @@ To view a single category, check the files/ folder.
 - [Yuhki Yamashita: Confessions of Modern Design (Welcome to the WIP)](https://www.youtube.com/watch?v=GacLX9amSao) - How do you make progress when the work is always in flux? What if some of the best features actually—gasp!—start with a solution instead of a problem? In thi...
 
 # computing_resources
-- [Mike Acton’s Expectations of Professional Software Engineers - Adam Johnson](https://adamj.eu/tech/2022/06/17/mike-actons-expectations-of-professional-software-engineers/) - In a 2019 talk/rant titled “Everyone Watching This Is Fired”, games industry veteran Mike Acton rattled off a sample of 50 things he expects of developers he works with. The title refers to his tongue-in-cheek suggestion that anyone who doesn’t meet all these requirements would be immediately fired.
-
 - [Systems Design 2.0](https://www.youtube.com/playlist) - Hopefully a strict improvement over the original version, more visual explanations
+
+- [Mike Acton’s Expectations of Professional Software Engineers - Adam Johnson](https://adamj.eu/tech/2022/06/17/mike-actons-expectations-of-professional-software-engineers/) - In a 2019 talk/rant titled “Everyone Watching This Is Fired”, games industry veteran Mike Acton rattled off a sample of 50 things he expects of developers he works with. The title refers to his tongue-in-cheek suggestion that anyone who doesn’t meet all these requirements would be immediately fired.
 
 - [High Performance Git](https://gitperf.com/)
 
@@ -1757,6 +1783,12 @@ To view a single category, check the files/ folder.
 - [donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.](https://github.com/donnemartin/system-design-primer#security)
 
 # stories
+- [Clarkesworld Magazine - Science Fiction & Fantasy](https://clarkesworldmagazine.com/kim_10_25//>
+
+	<meta property=) - Clarkesworld Science Fiction and Fantasy Magazine and Podcast. This page: Wire Mother by Isabel J. Kim
+
+- [I sexually identify as an attack helicopter]()
+
 - [REPRODUCE.md](https://will-keleher.com/fiction/reproduce.md/) - [Short Story] I've been flirting with a botclaw named Warble for 17 days. Their responses are clever, with the sort of wit that requires the same of the reader, but I feel like their substrate bleeds through every slow back-and-forth ping. Their messages feel accreted rather than composed, sedimentary layers of paint exposed…
 
 - [Lily, the Immortal](https://www.uncannymagazine.com/article/lily-the-immortal/) - In Lily’s last vlog, she says she’s not scared of dying. I know it’s a lie because her gaze drifts off camera and she blinks three times, like there’s something in her eyes. Lily was always a bad liar, but I am a very good editor, so her six-point-five million loyal subscribers never have to […]
@@ -1864,6 +1896,38 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
+- [Gilgo Beach serial killer Rex Heuermann hid his evil, but I spotted the fatal flaw that would bring him to justice | The Independent](https://www.independent.co.uk/news/world/americas/rex-heuermann-gilgo-beach-assistant-donna-sturman-b2997588.html?utm_campaign=liskiller)
+
+- [Application error: a client-side exception has occurred](https://www.bbc.com/news/world-asia-india-58944475)
+
+- [Trafficked, beaten and raped: raids reveal scale of abuse of women in Asia’s cyberscam centres](https://www.theguardian.com/global-development/2026/jun/29/trafficked-beaten-raped-raids-abuse-women-asia-cyberscam-centres) - As tens of thousands are freed, female survivors are increasingly reporting gender-based violence in the compounds, previously thought to hold mainly men
+
+- [The Secret Word Game Bank of America’s CEO Plays With Wall Street](https://www.wsj.com/finance/banking/the-secret-word-game-bank-of-americas-ceo-plays-with-wall-street-987dcbee) - It’s no happenstance that Brian Moynihan regularly jams “gainsay,” “concomitant” and “fantods” into otherwise ordinary sentences in analyst calls.
+
+- [The Armageddon Plan](https://www.theatlantic.com/magazine/archive/2004/03/the-armageddon-plan/302902/) - During the Reagan era Dick Cheney and Donald Rumsfeld were key players in a clandestine program designed to set aside the legal lines of succession and immediately install a new "President" in the event that a nuclear attack killed the country's leaders. The program helps explain the behavior of the Bush Administration on and after 9/11
+
+- [‘13 Years of Anticipation Deserves a Day Off.’ The ‘GTA VI’ Work Blackout Is Here](https://www.wired.com/story/13-years-of-anticipation-deserves-a-day-off-the-gta-vi-work-blackout-is-here/) - From taking sick days and vacation days to gaming at the office, many are going all out to embrace the franchise’s long-awaited release.
+
+- [How a 19-Year-Old Patriots Fan Helped the FBI Catch the Man Who Stole Tom Brady’s $500K Super Bowl Jersey](https://thesportsrush.com/nfl-news-how-a-19-year-old-patriots-fan-helped-the-fbi-catch-the-man-who-stole-tom-bradys-500k-super-bowl-jersey/) - Revisiting the time a reporter managed steal not one, but two of Tom Brady's Super Bowl jerseys and how a 19-year-old fan led the FBI to him
+
+- [America Loves Mahjong. Chinese Americans Hardly Recognize It.](https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html) - American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
+
+- [A.I. Is His Wingman](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) - To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?
+
+- [What’s in Those Drugs at Gas Stations? We Tested Some to Find Out.](https://www.nytimes.com/interactive/2026/11/23/well/gas-station-drugs-vape-weed-kratom-hallucinogens.html) - Inside gas station convenience stores and smoke shops, drugs are for sale — wrapped in candy-colored packaging. Some are not as advertised.
+
+- [A Man in Denver Has Been Throwing Eggs at Waymo Vehicles](https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html) - The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.
+
+- [Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/) - The AI-generated solution of the 167-year-old problem, long considered far out of reach to human mathematicians, caps off the technology’s year-long conquest of math in spectacular fashion
+
+- [Spotted on the D.C. Metro: Trump Staffer Accidentally Reveals Plan for Smithsonian Overhaul](https://www.propublica.org/article/dc-metro-smithsonian-american-history-plan) - The Trump administration has criticized the Smithsonian’s National Museum of American History for promoting “radical activist ideology.” Now, on a crowded Metro car, a staffer has — inadvertently — revealed what may be the White House’s plans.
+
+- [Kyrsten Sinema Sued Under Rare Law for Being a Home-Wrecker | The New Republic](https://newrepublic.com/post/205358/kyrsten-sinema-sued-homewrecker-affair-married-bodyguard?utm_campaign=mrf-tnr-social&utm_source=twitter&utm_medium=social&mrfcid=202611206afb63d3c6cfc47569b73654)
+
+- [Japan’s Suica Penguin Mascot Is Retiring. Fans Are Taking It Hard.](https://www.nytimes.com/2026/11/17/world/asia/japan-penguin-suica-card.html) - The Suica penguin has been a familiar presence on prepaid transit cards for more than 20 years. Its imminent retirement has prompted a wave of nostalgia.
+
+- [2 Psychologists in C.I.A. Interrogations Can Face Trial, Judge Rules](https://www.nytimes.com/2017/07/28/us/cia-interrogations-torture-psychologists.html) - The suit is one of the few attempts to hold people accountable for harm caused by the Central Intelligence Agency’s program in the years after the Sept. 11, 2001, attacks.
+
 - [The Elizabeth Holmes Documentary, Through the Eyes of the Reporter Who Exposed Her](https://www.nytimes.com/2026/10/17/business/theranos-fraud-elizabeth-holmes-documentary.html) - Ms. Holmes handed the makers of “You Can See Everything” — and the rest of the world — a microscope with which to observe and dissect her lies.
 
 - [For these Gen Z California kids, college's hottest club is Costco](https://www.sfgate.com/food/article/uc-costco-clubs-22494687.php) - Students are obsessed with the bulk-buying behemoth.
@@ -1895,8 +1959,6 @@ To view a single category, check the files/ folder.
 - [NewJeans Contracts Show How K-Pop Keeps Control of its Stars](https://www.nytimes.com/interactive/2026/11/05/world/asia/kpop-newjeans-contract.html) - NewJeans shattered records. Behind the scenes were unusually restrictive contracts, signed when the girls were ages 14 to 17.
 
 - [A ‘Miraculous Transformation’: How Kim Jong-un Fortified North Korea](https://www.nytimes.com/2026/06/08/world/asia/north-korea-kim-jong-un-pandemic-economy.html) - He used the pandemic to ruthlessly tighten his grip on the country. Then he energized its economy by leveraging Russia’s war in Ukraine.
-
-- [The Atlantic](https://www.theatlantic.com/magazine/archive/2004/03/the-armageddon-plan/302902/) - The Atlantic covers news, politics, culture, technology, health, and more, through its articles, podcasts, videos, and flagship magazine.
 
 - [From U.S., the ABC's of Jihad](https://www.washingtonpost.com/archive/politics/2002/03/23/from-us-the-abcs-of-jihad/d079075a-3ed3-4030-9a96-0d48f6355e54/)
 
@@ -2625,6 +2687,22 @@ To view a single category, check the files/ folder.
 - [Donkey Kong cheating case rocked by photos of illicit joystick modification](https://arstechnica.com/gaming/2023/02/did-billy-mitchell-use-this-illicit-joystick-to-set-a-donkey-kong-high-score/) - Tall, red-topped stick could prove crucial in Mitchell's defamation suit.
 
 # wikipedia
+- [Ken McElroy](https://en.wikipedia.org/w/index.php?title=Ken_McElroy&oldid=1385818170) - Kenneth Rex McElroy (June 16, 1934 – July 10, 1981) was an American criminal, convicted attempted murderer, child rapist, arsonist, and animal abuser who resided in Skidmore, Missouri. He was known as "the town bully", and his unsolved killing became the focus of international attention. Over the course of his life, McElroy was accused of dozens of ...
+
+- [Thanatotranscriptome](https://en.wikipedia.org/w/index.php?title=Thanatotranscriptome&oldid=1380234900) - The thanatotranscriptome denotes all RNA transcripts produced from the portions of the genome still active or awakened in the internal organs of a body following its death. It is relevant to the study of the biochemistry, microbiology, and biophysics of thanatology, in particular within forensic science. Some genes may continue to be expressed in ce...
+
+- [Shunpiking](https://en.wikipedia.org/w/index.php?title=Shunpiking&oldid=1371159788) - Shunpiking is the act of deliberately avoiding roads that require payment of a fee or toll to travel on them, usually by traveling on alternative "free" roads which bypass the toll road. The term comes from the word shun, meaning "to avoid", and pike, a term referring to turnpikes, which is another name for toll roads. People who often avoid toll ro...
+
+- [Dan Burros](https://en.wikipedia.org/w/index.php?title=Dan_Burros&oldid=1383004684) - Daniel Burros (March 5, 1937 – October 31, 1965) was an American neo-Nazi affiliated with several far-right organizations. Burros was once the third highest-ranking member of the American Nazi Party, and later a Grand Dragon of the Ku Klux Klan in New York. Within the far-right movement, Burros was known for the severity of his antisemitism. He edit...
+
+- [Josephine Baker](https://en.wikipedia.org/w/index.php?title=Josephine_Baker&oldid=1379488469) - Freda Josephine Baker (née McDonald; June 3, 1906 – April 12, 1975), spelled Joséphine Baker in French, was an American-born French dancer, singer, and actress, and a spy for the French Resistance. Her career was centered primarily in Europe, mostly in France. She was the first Black woman to star in a major motion picture, the 1927 French silent fi...
+
+- [Argentine ant](https://en.wikipedia.org/w/index.php?title=Argentine_ant&oldid=1375957366) - The Argentine ant (Linepithema humile, formerly Iridomyrmex humilis) is an ant native to northern Argentina, Uruguay, Paraguay, Bolivia and southern Brazil. This invasive species was inadvertently introduced by humans on a global scale and has become established in many Mediterranean climate areas, including South Africa, New Zealand, Japan, Easter ...
+
+- [Baba Anujka](https://en.wikipedia.org/w/index.php?title=Baba_Anujka&oldid=1379437976) - Ana di Pištonja, (née Drakšin or Draxin) better known as Baba Anujka, (Serbian Cyrillic: Баба Анујка; 1 July 1838 – 1 September 1938) was a Serbo-Romanian convicted serial killer and amateur chemist from the village of Vladimirovac, which was during her life part of the Austrian Empire, Austria-Hungary and eventually Yugoslavia. She poisoned at leas...
+
+- [Kardashev scale](https://en.wikipedia.org/w/index.php?title=Kardashev_scale&oldid=1379838901) - The Kardashev scale (Russian: шкала Кардашёва, romanized: shkala Kardashova) is a method of measuring a civilization's level of technological advancement based on the amount of energy it is capable of harnessing and using. As both a proposed method of tracking civilizational progress and a way to evaluate potential alien civilizations, it occupies a...
+
 - [CIA black sites](https://en.wikipedia.org/w/index.php?title=CIA_black_sites&oldid=1384036902) - Following the September 11 attacks of 2001 and subsequent war on terror, the United States Central Intelligence Agency (CIA) established a "Detention and Interrogation Program" that included a network of clandestine extrajudicial detention centres, officially known as "black sites", to detain, interrogate, and often torture suspected enemy combatant...
 
 - [Dasht-i-Leili massacre](https://en.wikipedia.org/w/index.php?title=Dasht-i-Leili_massacre&oldid=1383106933) - In December 2001, between 250 and 2,000 Taliban insurgents who had surrendered to the National Islamic Movement of Afghanistan (part of the Northern Alliance) were massacred while being transported to Sheberghan Prison in the Jowzjan Province. Fighters loyal to General Abdul Rashid Dostum tightly packed the prisoners into shipping containers in Kund...
@@ -3262,6 +3340,10 @@ To view a single category, check the files/ folder.
 - [Sony Pictures hack](https://en.wikipedia.org/w/index.php?title=Sony_Pictures_hack&oldid=1138937239) - On November 24, 2014, a hacker group identifying itself as "Guardians of Peace" leaked a release of confidential data from the film studio Sony Pictures Entertainment (SPE). The data included personal information about Sony Pictures employees and their families, emails between employees, information about executive salaries at the company, copies of...
 
 # misc
+- [Keyboard Graveyard](https://keyboard.rip) - Keyboard Graveyard is a collection of past keyboard vendors, designers, etc. that have closed shop, exit scammed, or fell off the face of this planet.
+
+- [little pixel library - hill house](https://hillhouse.neocities.org/cliques/library/)
+
 - [eyeball](https://eyeball.rory.codes/) - Click where you think the number falls on the line. A minimalist game of numerical intuition.
 
 - [How To Build Kites - 3 Extremely Simple Kites For Adults Or Big Kids!](https://www.my-best-kite.com/how-to-build-kites.html) - If you want to know how to build kites, you are at the right place. These 3 simple kites are super quick and easy, yet fly really well.
