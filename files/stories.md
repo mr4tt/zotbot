@@ -1,7 +1,5 @@
 # stories
-- [Clarkesworld Magazine - Science Fiction & Fantasy](https://clarkesworldmagazine.com/kim_10_25//>
-
-	<meta property=) - Clarkesworld Science Fiction and Fantasy Magazine and Podcast. This page: Wire Mother by Isabel J. Kim
+- [Wire Mother](https://clarkesworldmagazine.com/kim_10_25/) - Clarkesworld Science Fiction and Fantasy Magazine and Podcast. This page: Wire Mother by Isabel J. Kim
 
 - [I sexually identify as an attack helicopter]()
 

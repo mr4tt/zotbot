@@ -1,4 +1,8 @@
 # misc
+- [50 Vintage Color Slides Capturing People at Homes in the 1960s](https://www.vintag.es/2026/08/1960s-people-at-homes.html) - These vintage color slides offer a warm and intimate glimpse into everyday life inside American homes during the 1960s. From family gatherin...
+
+- [Incredible Aerial Photography Of Salt Farms](https://flashbak.com/salt-farm-483940/) - Photographed from above on a hovering DJI drone, Tom Hegen's pictures document salt production across the world
+
 - [Keyboard Graveyard](https://keyboard.rip) - Keyboard Graveyard is a collection of past keyboard vendors, designers, etc. that have closed shop, exit scammed, or fell off the face of this planet.
 
 - [little pixel library - hill house](https://hillhouse.neocities.org/cliques/library/)

@@ -1,7 +1,11 @@
 # misc_longform
-- [So You Want to Fight the Loneliness Epidemic](https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic) - Berkeley lesbians and Christian homeschool moms have a few things in common.
+- [Jurassic Park computers in excruciating detail](https://fabiensanglard.net/jurrasic_park_computers/index.html)
 
-- [After Work, We’ll Have Each Other](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other) - Once you realize what that means, you’ll be giving two cheers for the American work ethic.
+- [I Know What You Think of Me](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/06/15/i-know-what-you-think-of-me/) - Hearing other people’s uncensored opinions of you is an unpleasant reminder that you’re just another person in the world.
+
+- [Comal](https://meyersound.com/news/comal/) - Comal, a new restaurant located in Berkeley's lively downtown Arts District, is the first establishment of its kind to create an optimized aural environment using the new Libra acoustic image system and complementary Constellation active acoustic system from Meyer Sound. This unprecedented ability to dynamically control the sonic ambience of the spa...
+
+- [So You Want to Fight the Loneliness Epidemic](https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic) - Berkeley lesbians and Christian homeschool moms have a few things in common.
 
 - [What Shall I Teach My Son?](https://stevekrouse.com/ends)
 

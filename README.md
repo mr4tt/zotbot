@@ -278,9 +278,13 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
-- [So You Want to Fight the Loneliness Epidemic](https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic) - Berkeley lesbians and Christian homeschool moms have a few things in common.
+- [Jurassic Park computers in excruciating detail](https://fabiensanglard.net/jurrasic_park_computers/index.html)
 
-- [After Work, We’ll Have Each Other](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other) - Once you realize what that means, you’ll be giving two cheers for the American work ethic.
+- [I Know What You Think of Me](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/06/15/i-know-what-you-think-of-me/) - Hearing other people’s uncensored opinions of you is an unpleasant reminder that you’re just another person in the world.
+
+- [Comal](https://meyersound.com/news/comal/) - Comal, a new restaurant located in Berkeley's lively downtown Arts District, is the first establishment of its kind to create an optimized aural environment using the new Libra acoustic image system and complementary Constellation active acoustic system from Meyer Sound. This unprecedented ability to dynamically control the sonic ambience of the spa...
+
+- [So You Want to Fight the Loneliness Epidemic](https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic) - Berkeley lesbians and Christian homeschool moms have a few things in common.
 
 - [What Shall I Teach My Son?](https://stevekrouse.com/ends)
 
@@ -872,7 +876,7 @@ To view a single category, check the files/ folder.
 - [0K47](https://0k47.com/) - The official website and shop of 0K47. Find the latest content, buy merch, and support our nerdy apparel.
 
 # crochet
-- [YouTube](https://m.youtube.com/watch?v=aFC7biSDKX4)
+- [Crochet Belt Tutorial - How to Crochet a Belt - Tunisian Crochet Belt](https://www.youtube.com/watch?v=aFC7biSDKX4)
 
 - [Crochet Lace Spring Scarf Tutorial](https://www.youtube.com/watch?v=ZIsH5js9KyM)
 
@@ -962,8 +966,6 @@ To view a single category, check the files/ folder.
 - [Human-centered design considered harmful](https://dl.acm.org/doi/10.1145/1070960.1070976)
 
 # videos
-- [Why Amtrak’s long-distance trains even exist](https://www.youtube.com/watch?v=784ZfG4LS04)
-
 - [The Art Of Breaking Character (Ricky Gervais, Stephen Merchant, Ian McKellen) - Extras](https://www.youtube.com/watch?v=lWM4xiEbmgo)
 
 - [airplanes - klang amv](https://www.youtube.com/watch?v=EplPwE0SGnc)
@@ -1783,9 +1785,7 @@ To view a single category, check the files/ folder.
 - [donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.](https://github.com/donnemartin/system-design-primer#security)
 
 # stories
-- [Clarkesworld Magazine - Science Fiction & Fantasy](https://clarkesworldmagazine.com/kim_10_25//>
-
-	<meta property=) - Clarkesworld Science Fiction and Fantasy Magazine and Podcast. This page: Wire Mother by Isabel J. Kim
+- [Wire Mother](https://clarkesworldmagazine.com/kim_10_25/) - Clarkesworld Science Fiction and Fantasy Magazine and Podcast. This page: Wire Mother by Isabel J. Kim
 
 - [I sexually identify as an attack helicopter]()
 
@@ -1896,9 +1896,15 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
-- [Gilgo Beach serial killer Rex Heuermann hid his evil, but I spotted the fatal flaw that would bring him to justice | The Independent](https://www.independent.co.uk/news/world/americas/rex-heuermann-gilgo-beach-assistant-donna-sturman-b2997588.html?utm_campaign=liskiller)
+- [The uneasy coexistence of Yandex and the Kremlin](https://www.technologyreview.com/2020/08/19/1006438/yandex-putin-arkady-volozh-kremlin/) - Russia’s biggest tech company is almost a Silicon Valley all unto itself. But that comes at a price.
 
-- [Application error: a client-side exception has occurred](https://www.bbc.com/news/world-asia-india-58944475)
+- [The Empathy Punishment](https://www.grubstreet.com/article/chipotle-burrito-bowl-thrower-woman-judge-sentence-fast-food.html) - A woman hurled a burrito bowl at a Chipotle employee. Then a judge made her walk in the victim’s shoes.
+
+- [America Loves Mahjong. Chinese Americans Hardly Recognize It.](https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html) - American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
+
+- [Narendra Modi: 'Why is the Indian PM's photo on my Covid vaccine certificate?'](https://www.bbc.com/news/world-asia-india-58944475) - A 62-year-old Indian wants a new Covid-19 vaccine certificate without Narendra Modi's photograph.
+
+- [Serial killer Rex Heuermann hid his evil from me, but I saw his fatal flaw](https://www.independent.co.uk/news/world/americas/rex-heuermann-gilgo-beach-assistant-donna-sturman-b2997588.html) - Exclusive: ‘I used to always tell him, eat the crust,’ Donna Sturman, who worked for killer-of-eight Rex Heuermann, told The Independent as her former boss finally admitted to his monstrous deeds in a New York courtroom
 
 - [Trafficked, beaten and raped: raids reveal scale of abuse of women in Asia’s cyberscam centres](https://www.theguardian.com/global-development/2026/jun/29/trafficked-beaten-raped-raids-abuse-women-asia-cyberscam-centres) - As tens of thousands are freed, female survivors are increasingly reporting gender-based violence in the compounds, previously thought to hold mainly men
 
@@ -1909,8 +1915,6 @@ To view a single category, check the files/ folder.
 - [‘13 Years of Anticipation Deserves a Day Off.’ The ‘GTA VI’ Work Blackout Is Here](https://www.wired.com/story/13-years-of-anticipation-deserves-a-day-off-the-gta-vi-work-blackout-is-here/) - From taking sick days and vacation days to gaming at the office, many are going all out to embrace the franchise’s long-awaited release.
 
 - [How a 19-Year-Old Patriots Fan Helped the FBI Catch the Man Who Stole Tom Brady’s $500K Super Bowl Jersey](https://thesportsrush.com/nfl-news-how-a-19-year-old-patriots-fan-helped-the-fbi-catch-the-man-who-stole-tom-bradys-500k-super-bowl-jersey/) - Revisiting the time a reporter managed steal not one, but two of Tom Brady's Super Bowl jerseys and how a 19-year-old fan led the FBI to him
-
-- [America Loves Mahjong. Chinese Americans Hardly Recognize It.](https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html) - American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
 
 - [A.I. Is His Wingman](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) - To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?
 
@@ -3340,6 +3344,10 @@ To view a single category, check the files/ folder.
 - [Sony Pictures hack](https://en.wikipedia.org/w/index.php?title=Sony_Pictures_hack&oldid=1138937239) - On November 24, 2014, a hacker group identifying itself as "Guardians of Peace" leaked a release of confidential data from the film studio Sony Pictures Entertainment (SPE). The data included personal information about Sony Pictures employees and their families, emails between employees, information about executive salaries at the company, copies of...
 
 # misc
+- [50 Vintage Color Slides Capturing People at Homes in the 1960s](https://www.vintag.es/2026/08/1960s-people-at-homes.html) - These vintage color slides offer a warm and intimate glimpse into everyday life inside American homes during the 1960s. From family gatherin...
+
+- [Incredible Aerial Photography Of Salt Farms](https://flashbak.com/salt-farm-483940/) - Photographed from above on a hovering DJI drone, Tom Hegen's pictures document salt production across the world
+
 - [Keyboard Graveyard](https://keyboard.rip) - Keyboard Graveyard is a collection of past keyboard vendors, designers, etc. that have closed shop, exit scammed, or fell off the face of this planet.
 
 - [little pixel library - hill house](https://hillhouse.neocities.org/cliques/library/)

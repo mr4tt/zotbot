@@ -1,7 +1,13 @@
 # news
-- [Gilgo Beach serial killer Rex Heuermann hid his evil, but I spotted the fatal flaw that would bring him to justice | The Independent](https://www.independent.co.uk/news/world/americas/rex-heuermann-gilgo-beach-assistant-donna-sturman-b2997588.html?utm_campaign=liskiller)
+- [The uneasy coexistence of Yandex and the Kremlin](https://www.technologyreview.com/2020/08/19/1006438/yandex-putin-arkady-volozh-kremlin/) - Russia’s biggest tech company is almost a Silicon Valley all unto itself. But that comes at a price.
 
-- [Application error: a client-side exception has occurred](https://www.bbc.com/news/world-asia-india-58944475)
+- [The Empathy Punishment](https://www.grubstreet.com/article/chipotle-burrito-bowl-thrower-woman-judge-sentence-fast-food.html) - A woman hurled a burrito bowl at a Chipotle employee. Then a judge made her walk in the victim’s shoes.
+
+- [America Loves Mahjong. Chinese Americans Hardly Recognize It.](https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html) - American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
+
+- [Narendra Modi: 'Why is the Indian PM's photo on my Covid vaccine certificate?'](https://www.bbc.com/news/world-asia-india-58944475) - A 62-year-old Indian wants a new Covid-19 vaccine certificate without Narendra Modi's photograph.
+
+- [Serial killer Rex Heuermann hid his evil from me, but I saw his fatal flaw](https://www.independent.co.uk/news/world/americas/rex-heuermann-gilgo-beach-assistant-donna-sturman-b2997588.html) - Exclusive: ‘I used to always tell him, eat the crust,’ Donna Sturman, who worked for killer-of-eight Rex Heuermann, told The Independent as her former boss finally admitted to his monstrous deeds in a New York courtroom
 
 - [Trafficked, beaten and raped: raids reveal scale of abuse of women in Asia’s cyberscam centres](https://www.theguardian.com/global-development/2026/jun/29/trafficked-beaten-raped-raids-abuse-women-asia-cyberscam-centres) - As tens of thousands are freed, female survivors are increasingly reporting gender-based violence in the compounds, previously thought to hold mainly men
 
@@ -12,8 +18,6 @@
 - [‘13 Years of Anticipation Deserves a Day Off.’ The ‘GTA VI’ Work Blackout Is Here](https://www.wired.com/story/13-years-of-anticipation-deserves-a-day-off-the-gta-vi-work-blackout-is-here/) - From taking sick days and vacation days to gaming at the office, many are going all out to embrace the franchise’s long-awaited release.
 
 - [How a 19-Year-Old Patriots Fan Helped the FBI Catch the Man Who Stole Tom Brady’s $500K Super Bowl Jersey](https://thesportsrush.com/nfl-news-how-a-19-year-old-patriots-fan-helped-the-fbi-catch-the-man-who-stole-tom-bradys-500k-super-bowl-jersey/) - Revisiting the time a reporter managed steal not one, but two of Tom Brady's Super Bowl jerseys and how a 19-year-old fan led the FBI to him
-
-- [America Loves Mahjong. Chinese Americans Hardly Recognize It.](https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html) - American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
 
 - [A.I. Is His Wingman](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) - To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?
 
