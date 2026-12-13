@@ -278,6 +278,10 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
+- [Sanderson, Fantasylands, and the Subversive Geography of Roshar](https://reactormag.com/sanderson-fantasylands-and-the-subversive-geography-of-roshar/) - How the Stormlight Archive takes stock fantasy rules and turns them upside down
+
+- [Snow on a web page, from marquee to random()](https://mcslayer.com/articles/css-snow/) - In winter it snows on websites too. I rebuilt the same snowfall ten ways, from a marquee tag to a jQuery plugin to a React component, and then made it with CSS random(): one stylesheet, no script and no added elements.
+
 - [Jurassic Park computers in excruciating detail](https://fabiensanglard.net/jurrasic_park_computers/index.html)
 
 - [I Know What You Think of Me](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/06/15/i-know-what-you-think-of-me/) - Hearing other people’s uncensored opinions of you is an unpleasant reminder that you’re just another person in the world.
@@ -1896,6 +1900,14 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
+- [What Happened at the Peptide Party?](https://mamathemagazine.com/what-happened-at-the-peptide-party/) - Sex, drugs, and melanocortin receptor agonists
+
+- [Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine](https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html) - The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.
+
+- [Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed](https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/) - Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.
+
+- [Are You There, Trump? It’s Me, Luke.](https://slate.com/life/2026/12/phone-number-call-donald-trump-news-media.html) - If you catch him at the right time, the president will talk to just about anyone. That’s by design.
+
 - [The uneasy coexistence of Yandex and the Kremlin](https://www.technologyreview.com/2020/08/19/1006438/yandex-putin-arkady-volozh-kremlin/) - Russia’s biggest tech company is almost a Silicon Valley all unto itself. But that comes at a price.
 
 - [The Empathy Punishment](https://www.grubstreet.com/article/chipotle-burrito-bowl-thrower-woman-judge-sentence-fast-food.html) - A woman hurled a burrito bowl at a Chipotle employee. Then a judge made her walk in the victim’s shoes.

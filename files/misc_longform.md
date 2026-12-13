@@ -1,4 +1,8 @@
 # misc_longform
+- [Sanderson, Fantasylands, and the Subversive Geography of Roshar](https://reactormag.com/sanderson-fantasylands-and-the-subversive-geography-of-roshar/) - How the Stormlight Archive takes stock fantasy rules and turns them upside down
+
+- [Snow on a web page, from marquee to random()](https://mcslayer.com/articles/css-snow/) - In winter it snows on websites too. I rebuilt the same snowfall ten ways, from a marquee tag to a jQuery plugin to a React component, and then made it with CSS random(): one stylesheet, no script and no added elements.
+
 - [Jurassic Park computers in excruciating detail](https://fabiensanglard.net/jurrasic_park_computers/index.html)
 
 - [I Know What You Think of Me](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/06/15/i-know-what-you-think-of-me/) - Hearing other people’s uncensored opinions of you is an unpleasant reminder that you’re just another person in the world.

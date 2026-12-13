@@ -1,4 +1,12 @@
 # news
+- [What Happened at the Peptide Party?](https://mamathemagazine.com/what-happened-at-the-peptide-party/) - Sex, drugs, and melanocortin receptor agonists
+
+- [Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine](https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html) - The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.
+
+- [Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed](https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/) - Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.
+
+- [Are You There, Trump? It’s Me, Luke.](https://slate.com/life/2026/12/phone-number-call-donald-trump-news-media.html) - If you catch him at the right time, the president will talk to just about anyone. That’s by design.
+
 - [The uneasy coexistence of Yandex and the Kremlin](https://www.technologyreview.com/2020/08/19/1006438/yandex-putin-arkady-volozh-kremlin/) - Russia’s biggest tech company is almost a Silicon Valley all unto itself. But that comes at a price.
 
 - [The Empathy Punishment](https://www.grubstreet.com/article/chipotle-burrito-bowl-thrower-woman-judge-sentence-fast-food.html) - A woman hurled a burrito bowl at a Chipotle employee. Then a judge made her walk in the victim’s shoes.
