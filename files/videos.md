@@ -3,6 +3,8 @@
 
 - [airplanes - klang amv](https://www.youtube.com/watch?v=EplPwE0SGnc)
 
+- [BSidesSF 2025 - Lex Sleuther - A Novel Approach to Script Language Detection](https://www.youtube.com/watch?v=1lvg3b7Vv_4)
+
 - [Cars are surveillance devices. Here's the proof.](https://www.youtube.com/watch?v=J7oTWytFCmE)
 
 - [The Art of Delayed Gratification](https://youtube.com/watch?v=7aSE-aIPyGo)

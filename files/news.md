@@ -1,4 +1,10 @@
 # news
+- [Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls) - Trump approved action three times, sources say.
+
+- [The Cat and the Stock-Footage CEO: How a Digital Trail Helped Unmask an Iranian Money Machine](https://www.occrp.org/en/investigation/the-cat-and-the-stock-footage-ceo-how-a-digital-trail-helped-unmask-an-iranian-money-machine) - A woman named Elizabeth Newman supposedly runs two U.K.-registered crypto exchanges. But she appears to be a corporate fiction used as a front for a convicted embezzler whom the United States has accused of moving billions of dollars’ worth of digital assets on behalf of Iran’s repressive regime.
+
+- [Everyone is stealing TV](https://www.theverge.com/streaming/873416/piracy-streaming-boxes) - Fed up with increasing subscription prices, viewers embrace rogue streaming boxes.
+
 - [What Happened at the Peptide Party?](https://mamathemagazine.com/what-happened-at-the-peptide-party/) - Sex, drugs, and melanocortin receptor agonists
 
 - [Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine](https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html) - The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.

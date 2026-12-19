@@ -1,4 +1,6 @@
 # misc_longform
+- [This 38-year-old study is still spreading bad ideas about addiction](https://theoutline.com/post/2205/this-38-year-old-study-is-still-spreading-bad-ideas-about-addiction) - The Rat Park study was flawed and its findings have been oversimplified, but it keeps getting cited.
+
 - [Sanderson, Fantasylands, and the Subversive Geography of Roshar](https://reactormag.com/sanderson-fantasylands-and-the-subversive-geography-of-roshar/) - How the Stormlight Archive takes stock fantasy rules and turns them upside down
 
 - [Snow on a web page, from marquee to random()](https://mcslayer.com/articles/css-snow/) - In winter it snows on websites too. I rebuilt the same snowfall ten ways, from a marquee tag to a jQuery plugin to a React component, and then made it with CSS random(): one stylesheet, no script and no added elements.

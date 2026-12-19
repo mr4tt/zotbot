@@ -1,4 +1,6 @@
 # design_resources
+- [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
+
 - [Daoho Portfolio](https://www.daoho.dev/)
 
 - [Color Palette Generator – Color Wheel Tool | Adobe Express​](https://color.adobe.com/create/color-wheel) - Use the color palette generator to create harmonious color schemes with the interactive color wheel. Choose a base color, apply a harmony, and design with confidence in Adobe Express.

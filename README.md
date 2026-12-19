@@ -278,6 +278,8 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
+- [This 38-year-old study is still spreading bad ideas about addiction](https://theoutline.com/post/2205/this-38-year-old-study-is-still-spreading-bad-ideas-about-addiction) - The Rat Park study was flawed and its findings have been oversimplified, but it keeps getting cited.
+
 - [Sanderson, Fantasylands, and the Subversive Geography of Roshar](https://reactormag.com/sanderson-fantasylands-and-the-subversive-geography-of-roshar/) - How the Stormlight Archive takes stock fantasy rules and turns them upside down
 
 - [Snow on a web page, from marquee to random()](https://mcslayer.com/articles/css-snow/) - In winter it snows on websites too. I rebuilt the same snowfall ten ways, from a marquee tag to a jQuery plugin to a React component, and then made it with CSS random(): one stylesheet, no script and no added elements.
@@ -974,6 +976,8 @@ To view a single category, check the files/ folder.
 
 - [airplanes - klang amv](https://www.youtube.com/watch?v=EplPwE0SGnc)
 
+- [BSidesSF 2025 - Lex Sleuther - A Novel Approach to Script Language Detection](https://www.youtube.com/watch?v=1lvg3b7Vv_4)
+
 - [Cars are surveillance devices. Here's the proof.](https://www.youtube.com/watch?v=J7oTWytFCmE)
 
 - [The Art of Delayed Gratification](https://youtube.com/watch?v=7aSE-aIPyGo)
@@ -1325,6 +1329,8 @@ To view a single category, check the files/ folder.
 - [GTD Made Simple: Why I think the Internet needs one more blog post about “Getting Things Done”](https://www.theexclusive.org/2015/11/gtd-made-simple-why-i-think-internet.html) - I’m naturally disorganised, but I have so much stuff to do that out of necessity I get organized. (Then more stuff comes and I get disorganised again.) The way I get organized is by attempting to follow a system called GTD. GTD comes from a book by David Allen called Getting Things Done. The book is an unusual read, a mix of management-speak, Zen-sp...
 
 # design_resources
+- [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
+
 - [Daoho Portfolio](https://www.daoho.dev/)
 
 - [Color Palette Generator – Color Wheel Tool | Adobe Express​](https://color.adobe.com/create/color-wheel) - Use the color palette generator to create harmonious color schemes with the interactive color wheel. Choose a base color, apply a harmony, and design with confidence in Adobe Express.
@@ -1900,6 +1906,12 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
+- [Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls) - Trump approved action three times, sources say.
+
+- [The Cat and the Stock-Footage CEO: How a Digital Trail Helped Unmask an Iranian Money Machine](https://www.occrp.org/en/investigation/the-cat-and-the-stock-footage-ceo-how-a-digital-trail-helped-unmask-an-iranian-money-machine) - A woman named Elizabeth Newman supposedly runs two U.K.-registered crypto exchanges. But she appears to be a corporate fiction used as a front for a convicted embezzler whom the United States has accused of moving billions of dollars’ worth of digital assets on behalf of Iran’s repressive regime.
+
+- [Everyone is stealing TV](https://www.theverge.com/streaming/873416/piracy-streaming-boxes) - Fed up with increasing subscription prices, viewers embrace rogue streaming boxes.
+
 - [What Happened at the Peptide Party?](https://mamathemagazine.com/what-happened-at-the-peptide-party/) - Sex, drugs, and melanocortin receptor agonists
 
 - [Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine](https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html) - The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.
@@ -3356,6 +3368,8 @@ To view a single category, check the files/ folder.
 - [Sony Pictures hack](https://en.wikipedia.org/w/index.php?title=Sony_Pictures_hack&oldid=1138937239) - On November 24, 2014, a hacker group identifying itself as "Guardians of Peace" leaked a release of confidential data from the film studio Sony Pictures Entertainment (SPE). The data included personal information about Sony Pictures employees and their families, emails between employees, information about executive salaries at the company, copies of...
 
 # misc
+- [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
+
 - [50 Vintage Color Slides Capturing People at Homes in the 1960s](https://www.vintag.es/2026/08/1960s-people-at-homes.html) - These vintage color slides offer a warm and intimate glimpse into everyday life inside American homes during the 1960s. From family gatherin...
 
 - [Incredible Aerial Photography Of Salt Farms](https://flashbak.com/salt-farm-483940/) - Photographed from above on a hovering DJI drone, Tom Hegen's pictures document salt production across the world
