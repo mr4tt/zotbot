@@ -278,6 +278,8 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
+- [What We Lost When We Quit Using Crappy Old Web Forums](https://tedium.co/2026/07/01/online-web-forums-retrospective/) - Old web forums were poorly coded and rough around the edges, but maybe we gave up on them too quickly in the social media era.
+
 - [This 38-year-old study is still spreading bad ideas about addiction](https://theoutline.com/post/2205/this-38-year-old-study-is-still-spreading-bad-ideas-about-addiction) - The Rat Park study was flawed and its findings have been oversimplified, but it keeps getting cited.
 
 - [Sanderson, Fantasylands, and the Subversive Geography of Roshar](https://reactormag.com/sanderson-fantasylands-and-the-subversive-geography-of-roshar/) - How the Stormlight Archive takes stock fantasy rules and turns them upside down
@@ -1329,6 +1331,8 @@ To view a single category, check the files/ folder.
 - [GTD Made Simple: Why I think the Internet needs one more blog post about “Getting Things Done”](https://www.theexclusive.org/2015/11/gtd-made-simple-why-i-think-internet.html) - I’m naturally disorganised, but I have so much stuff to do that out of necessity I get organized. (Then more stuff comes and I get disorganised again.) The way I get organized is by attempting to follow a system called GTD. GTD comes from a book by David Allen called Getting Things Done. The book is an unusual read, a mix of management-speak, Zen-sp...
 
 # design_resources
+- [House sends sweeping permitting bill that's split environmentalists to Trump's desk](https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja) - The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.
+
 - [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
 
 - [Daoho Portfolio](https://www.daoho.dev/)
@@ -1906,6 +1910,8 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
+- [Mail by boat connects isolated community in Hells Canyon](https://www.opb.org/article/2026/12/10/hells-canyon-oregon-river-gorge-mail-by-boat/) - "Oregon Field Guide" rides along on the weekly Hells Canyon mail route, a nearly 200-mile round trip in North America’s deepest river gorge.
+
 - [Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls) - Trump approved action three times, sources say.
 
 - [The Cat and the Stock-Footage CEO: How a Digital Trail Helped Unmask an Iranian Money Machine](https://www.occrp.org/en/investigation/the-cat-and-the-stock-footage-ceo-how-a-digital-trail-helped-unmask-an-iranian-money-machine) - A woman named Elizabeth Newman supposedly runs two U.K.-registered crypto exchanges. But she appears to be a corporate fiction used as a front for a convicted embezzler whom the United States has accused of moving billions of dollars’ worth of digital assets on behalf of Iran’s repressive regime.

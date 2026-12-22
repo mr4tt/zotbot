@@ -1,4 +1,6 @@
 # news
+- [Mail by boat connects isolated community in Hells Canyon](https://www.opb.org/article/2026/12/10/hells-canyon-oregon-river-gorge-mail-by-boat/) - "Oregon Field Guide" rides along on the weekly Hells Canyon mail route, a nearly 200-mile round trip in North America’s deepest river gorge.
+
 - [Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls) - Trump approved action three times, sources say.
 
 - [The Cat and the Stock-Footage CEO: How a Digital Trail Helped Unmask an Iranian Money Machine](https://www.occrp.org/en/investigation/the-cat-and-the-stock-footage-ceo-how-a-digital-trail-helped-unmask-an-iranian-money-machine) - A woman named Elizabeth Newman supposedly runs two U.K.-registered crypto exchanges. But she appears to be a corporate fiction used as a front for a convicted embezzler whom the United States has accused of moving billions of dollars’ worth of digital assets on behalf of Iran’s repressive regime.

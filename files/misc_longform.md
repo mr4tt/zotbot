@@ -1,4 +1,6 @@
 # misc_longform
+- [What We Lost When We Quit Using Crappy Old Web Forums](https://tedium.co/2026/07/01/online-web-forums-retrospective/) - Old web forums were poorly coded and rough around the edges, but maybe we gave up on them too quickly in the social media era.
+
 - [This 38-year-old study is still spreading bad ideas about addiction](https://theoutline.com/post/2205/this-38-year-old-study-is-still-spreading-bad-ideas-about-addiction) - The Rat Park study was flawed and its findings have been oversimplified, but it keeps getting cited.
 
 - [Sanderson, Fantasylands, and the Subversive Geography of Roshar](https://reactormag.com/sanderson-fantasylands-and-the-subversive-geography-of-roshar/) - How the Stormlight Archive takes stock fantasy rules and turns them upside down

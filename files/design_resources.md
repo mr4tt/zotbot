@@ -1,4 +1,6 @@
 # design_resources
+- [House sends sweeping permitting bill that's split environmentalists to Trump's desk](https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja) - The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.
+
 - [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
 
 - [Daoho Portfolio](https://www.daoho.dev/)
