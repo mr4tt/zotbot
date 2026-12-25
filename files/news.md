@@ -1,4 +1,12 @@
 # news
+- [nytimes.com](https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html?utm_source=substack&utm_medium=email)
+
+- [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/) - Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.
+
+- [Seniors caring for seniors: What caregiving looks like in a super-aged society](https://www.straitstimes.com/multimedia/graphics/2026/05/senior-caregivers/index.html) - As Singapore’s population ages, more seniors are becoming caregivers to other seniors. Here’s a look into the challenges they face and what we can do to help them.
+
+- [David Ellison’s Scorched-Earth Campaign to Forge a Media Empire](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) - The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.
+
 - [Mail by boat connects isolated community in Hells Canyon](https://www.opb.org/article/2026/12/10/hells-canyon-oregon-river-gorge-mail-by-boat/) - "Oregon Field Guide" rides along on the weekly Hells Canyon mail route, a nearly 200-mile round trip in North America’s deepest river gorge.
 
 - [Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls) - Trump approved action three times, sources say.

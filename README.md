@@ -278,6 +278,8 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
+- [Indoor Trout Stream](http://www.weirduniverse.net/blog/comments/indoor_trout_stream) - Source.
+
 - [What We Lost When We Quit Using Crappy Old Web Forums](https://tedium.co/2026/07/01/online-web-forums-retrospective/) - Old web forums were poorly coded and rough around the edges, but maybe we gave up on them too quickly in the social media era.
 
 - [This 38-year-old study is still spreading bad ideas about addiction](https://theoutline.com/post/2205/this-38-year-old-study-is-still-spreading-bad-ideas-about-addiction) - The Rat Park study was flawed and its findings have been oversimplified, but it keeps getting cited.
@@ -1910,6 +1912,14 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
+- [nytimes.com](https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html?utm_source=substack&utm_medium=email)
+
+- [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/) - Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.
+
+- [Seniors caring for seniors: What caregiving looks like in a super-aged society](https://www.straitstimes.com/multimedia/graphics/2026/05/senior-caregivers/index.html) - As Singapore’s population ages, more seniors are becoming caregivers to other seniors. Here’s a look into the challenges they face and what we can do to help them.
+
+- [David Ellison’s Scorched-Earth Campaign to Forge a Media Empire](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) - The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.
+
 - [Mail by boat connects isolated community in Hells Canyon](https://www.opb.org/article/2026/12/10/hells-canyon-oregon-river-gorge-mail-by-boat/) - "Oregon Field Guide" rides along on the weekly Hells Canyon mail route, a nearly 200-mile round trip in North America’s deepest river gorge.
 
 - [Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls) - Trump approved action three times, sources say.
@@ -3374,6 +3384,8 @@ To view a single category, check the files/ folder.
 - [Sony Pictures hack](https://en.wikipedia.org/w/index.php?title=Sony_Pictures_hack&oldid=1138937239) - On November 24, 2014, a hacker group identifying itself as "Guardians of Peace" leaked a release of confidential data from the film studio Sony Pictures Entertainment (SPE). The data included personal information about Sony Pictures employees and their families, emails between employees, information about executive salaries at the company, copies of...
 
 # misc
+- [The Baseball Walk-Up Song Database](https://walkupdb.com/artists/365)
+
 - [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
 
 - [50 Vintage Color Slides Capturing People at Homes in the 1960s](https://www.vintag.es/2026/08/1960s-people-at-homes.html) - These vintage color slides offer a warm and intimate glimpse into everyday life inside American homes during the 1960s. From family gatherin...
