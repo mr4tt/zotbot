@@ -976,6 +976,8 @@ To view a single category, check the files/ folder.
 - [Human-centered design considered harmful](https://dl.acm.org/doi/10.1145/1070960.1070976)
 
 # videos
+- [YouTube](https://m.youtube.com/watch?v=4v8MuIucCB8)
+
 - [The Art Of Breaking Character (Ricky Gervais, Stephen Merchant, Ian McKellen) - Extras](https://www.youtube.com/watch?v=lWM4xiEbmgo)
 
 - [airplanes - klang amv](https://www.youtube.com/watch?v=EplPwE0SGnc)
@@ -1912,7 +1914,11 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
-- [nytimes.com](https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html?utm_source=substack&utm_medium=email)
+- [A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover](https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover) - A conversation about the Skylink people mover train between a city attorney and a consultant was included in a legal battle between the airport and the project contractor.
+
+- [The Year Every Brand Promised to Solve Your Scrolling Problem](https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/) - In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?
+
+- [nytimes.com](https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html)
 
 - [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/) - Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.
 
@@ -2731,6 +2737,8 @@ To view a single category, check the files/ folder.
 - [Donkey Kong cheating case rocked by photos of illicit joystick modification](https://arstechnica.com/gaming/2023/02/did-billy-mitchell-use-this-illicit-joystick-to-set-a-donkey-kong-high-score/) - Tall, red-topped stick could prove crucial in Mitchell's defamation suit.
 
 # wikipedia
+- [Tesla Diner](https://en.wikipedia.org/w/index.php?title=Tesla_Diner&oldid=1378931597) - The Tesla Diner is a restaurant on Santa Monica Boulevard in Los Angeles operated by Tesla, Inc. It serves traditional American cuisine such as burgers, hot dogs, and French fries and includes a drive-in theater and 75 V4 Supercharger stalls. It opened on July 21, 2025.
+
 - [Ken McElroy](https://en.wikipedia.org/w/index.php?title=Ken_McElroy&oldid=1385818170) - Kenneth Rex McElroy (June 16, 1934 – July 10, 1981) was an American criminal, convicted attempted murderer, child rapist, arsonist, and animal abuser who resided in Skidmore, Missouri. He was known as "the town bully", and his unsolved killing became the focus of international attention. Over the course of his life, McElroy was accused of dozens of ...
 
 - [Thanatotranscriptome](https://en.wikipedia.org/w/index.php?title=Thanatotranscriptome&oldid=1380234900) - The thanatotranscriptome denotes all RNA transcripts produced from the portions of the genome still active or awakened in the internal organs of a body following its death. It is relevant to the study of the biochemistry, microbiology, and biophysics of thanatology, in particular within forensic science. Some genes may continue to be expressed in ce...

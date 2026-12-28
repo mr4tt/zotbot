@@ -1,5 +1,9 @@
 # news
-- [nytimes.com](https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html?utm_source=substack&utm_medium=email)
+- [A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover](https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover) - A conversation about the Skylink people mover train between a city attorney and a consultant was included in a legal battle between the airport and the project contractor.
+
+- [The Year Every Brand Promised to Solve Your Scrolling Problem](https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/) - In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?
+
+- [nytimes.com](https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html)
 
 - [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/) - Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.
 

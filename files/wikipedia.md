@@ -1,4 +1,6 @@
 # wikipedia
+- [Tesla Diner](https://en.wikipedia.org/w/index.php?title=Tesla_Diner&oldid=1378931597) - The Tesla Diner is a restaurant on Santa Monica Boulevard in Los Angeles operated by Tesla, Inc. It serves traditional American cuisine such as burgers, hot dogs, and French fries and includes a drive-in theater and 75 V4 Supercharger stalls. It opened on July 21, 2025.
+
 - [Ken McElroy](https://en.wikipedia.org/w/index.php?title=Ken_McElroy&oldid=1385818170) - Kenneth Rex McElroy (June 16, 1934 – July 10, 1981) was an American criminal, convicted attempted murderer, child rapist, arsonist, and animal abuser who resided in Skidmore, Missouri. He was known as "the town bully", and his unsolved killing became the focus of international attention. Over the course of his life, McElroy was accused of dozens of ...
 
 - [Thanatotranscriptome](https://en.wikipedia.org/w/index.php?title=Thanatotranscriptome&oldid=1380234900) - The thanatotranscriptome denotes all RNA transcripts produced from the portions of the genome still active or awakened in the internal organs of a body following its death. It is relevant to the study of the biochemistry, microbiology, and biophysics of thanatology, in particular within forensic science. Some genes may continue to be expressed in ce...
