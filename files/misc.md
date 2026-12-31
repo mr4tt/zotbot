@@ -1,4 +1,6 @@
 # misc
+- [The life of a composer](https://composer.pablostanley.com/#476)
+
 - [The Baseball Walk-Up Song Database](https://walkupdb.com/artists/365)
 
 - [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...

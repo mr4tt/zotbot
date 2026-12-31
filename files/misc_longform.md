@@ -1,4 +1,6 @@
 # misc_longform
+- [The Afterlife of Pi](https://pudding.cool/2026/11/pi) - A 150-year visual exploration of obsession and randomness.
+
 - [Indoor Trout Stream](http://www.weirduniverse.net/blog/comments/indoor_trout_stream) - Source.
 
 - [What We Lost When We Quit Using Crappy Old Web Forums](https://tedium.co/2026/07/01/online-web-forums-retrospective/) - Old web forums were poorly coded and rough around the edges, but maybe we gave up on them too quickly in the social media era.

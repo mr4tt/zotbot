@@ -1,4 +1,6 @@
 # wikipedia
+- [A.E.I.O.U.](https://en.wikipedia.org/w/index.php?title=A.E.I.O.U.&oldid=1367592414) - "A.E.I.O.U." (sometimes spelled A.E.I.O.V.) was a symbolic device coined by Emperor Frederick III (1415–1493) and historically used as a motto by the Habsburgs. One note in his notebook (discovered in 1666), though not in the same hand, explains it in German and Latin as "All the world is subject to Austria" (Alles Erdreich ist Oesterreich untertan ...
+
 - [Tesla Diner](https://en.wikipedia.org/w/index.php?title=Tesla_Diner&oldid=1378931597) - The Tesla Diner is a restaurant on Santa Monica Boulevard in Los Angeles operated by Tesla, Inc. It serves traditional American cuisine such as burgers, hot dogs, and French fries and includes a drive-in theater and 75 V4 Supercharger stalls. It opened on July 21, 2025.
 
 - [Ken McElroy](https://en.wikipedia.org/w/index.php?title=Ken_McElroy&oldid=1385818170) - Kenneth Rex McElroy (June 16, 1934 – July 10, 1981) was an American criminal, convicted attempted murderer, child rapist, arsonist, and animal abuser who resided in Skidmore, Missouri. He was known as "the town bully", and his unsolved killing became the focus of international attention. Over the course of his life, McElroy was accused of dozens of ...

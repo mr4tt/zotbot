@@ -278,6 +278,8 @@ To view a single category, check the files/ folder.
 - [It's Nicky Case!](https://ncase.me) - i make shtuff for curious & playful peeps
 
 # misc_longform
+- [The Afterlife of Pi](https://pudding.cool/2026/11/pi) - A 150-year visual exploration of obsession and randomness.
+
 - [Indoor Trout Stream](http://www.weirduniverse.net/blog/comments/indoor_trout_stream) - Source.
 
 - [What We Lost When We Quit Using Crappy Old Web Forums](https://tedium.co/2026/07/01/online-web-forums-retrospective/) - Old web forums were poorly coded and rough around the edges, but maybe we gave up on them too quickly in the social media era.
@@ -2737,6 +2739,8 @@ To view a single category, check the files/ folder.
 - [Donkey Kong cheating case rocked by photos of illicit joystick modification](https://arstechnica.com/gaming/2023/02/did-billy-mitchell-use-this-illicit-joystick-to-set-a-donkey-kong-high-score/) - Tall, red-topped stick could prove crucial in Mitchell's defamation suit.
 
 # wikipedia
+- [A.E.I.O.U.](https://en.wikipedia.org/w/index.php?title=A.E.I.O.U.&oldid=1367592414) - "A.E.I.O.U." (sometimes spelled A.E.I.O.V.) was a symbolic device coined by Emperor Frederick III (1415–1493) and historically used as a motto by the Habsburgs. One note in his notebook (discovered in 1666), though not in the same hand, explains it in German and Latin as "All the world is subject to Austria" (Alles Erdreich ist Oesterreich untertan ...
+
 - [Tesla Diner](https://en.wikipedia.org/w/index.php?title=Tesla_Diner&oldid=1378931597) - The Tesla Diner is a restaurant on Santa Monica Boulevard in Los Angeles operated by Tesla, Inc. It serves traditional American cuisine such as burgers, hot dogs, and French fries and includes a drive-in theater and 75 V4 Supercharger stalls. It opened on July 21, 2025.
 
 - [Ken McElroy](https://en.wikipedia.org/w/index.php?title=Ken_McElroy&oldid=1385818170) - Kenneth Rex McElroy (June 16, 1934 – July 10, 1981) was an American criminal, convicted attempted murderer, child rapist, arsonist, and animal abuser who resided in Skidmore, Missouri. He was known as "the town bully", and his unsolved killing became the focus of international attention. Over the course of his life, McElroy was accused of dozens of ...
@@ -3392,6 +3396,8 @@ To view a single category, check the files/ folder.
 - [Sony Pictures hack](https://en.wikipedia.org/w/index.php?title=Sony_Pictures_hack&oldid=1138937239) - On November 24, 2014, a hacker group identifying itself as "Guardians of Peace" leaked a release of confidential data from the film studio Sony Pictures Entertainment (SPE). The data included personal information about Sony Pictures employees and their families, emails between employees, information about executive salaries at the company, copies of...
 
 # misc
+- [The life of a composer](https://composer.pablostanley.com/#476)
+
 - [The Baseball Walk-Up Song Database](https://walkupdb.com/artists/365)
 
 - [A. M. Cassandre: The Architect of Modern Poster Design](https://www.vintag.es/2026/11/a-m-cassandre.html) - A. M. Cassandre (1901–1968), born Adolphe Jean-Marie Mouron, was one of the most influential graphic designers and poster artists of the 20t...
