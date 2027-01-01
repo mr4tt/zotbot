@@ -1916,6 +1916,12 @@ To view a single category, check the files/ folder.
 - [Requiem for a Dollface](https://www.uncannymagazine.com/article/requiem-for-a-dollface/) - The doll was dead. There was nothing for it. Bear had seen bad cases before: legs ripped off, heads torn from necks, hair rudely shorn. Dolls mutilated by ink, fire, even—once—the lawn mower. Not every child loved their toys gently. That was life. This was murder. He wondered if the little girl knew yet. It […]
 
 # news
+- [This Is What a Quantum Guitar Sounds Like](https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/) - A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.
+
+- [Some international artists are skipping U.S. tours. Others may follow suit](https://www.npr.org/2026/07/14/nx-s1-5783845/visa-process-artists-us) - The visa process for visiting artists has always been complicated and expensive. Under the current administration, it's gotten significantly worse.
+
+- [Teen Who Hacked CIA Director's Email Tells How He Did It](https://www.wired.com/2015/10/hacker-who-broke-into-cia-director-john-brennan-email-tells-how-he-did-it/) - The hacker who allegedly broke into CIA Director John Brennan's private AOL email account tells WIRED how he did it.
+
 - [A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover](https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover) - A conversation about the Skylink people mover train between a city attorney and a consultant was included in a legal battle between the airport and the project contractor.
 
 - [The Year Every Brand Promised to Solve Your Scrolling Problem](https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/) - In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?
@@ -2739,6 +2745,10 @@ To view a single category, check the files/ folder.
 - [Donkey Kong cheating case rocked by photos of illicit joystick modification](https://arstechnica.com/gaming/2023/02/did-billy-mitchell-use-this-illicit-joystick-to-set-a-donkey-kong-high-score/) - Tall, red-topped stick could prove crucial in Mitchell's defamation suit.
 
 # wikipedia
+- [<i>Taylor v. City of Saginaw</i>](https://en.wikipedia.org/w/index.php?title=Taylor_v._City_of_Saginaw&oldid=1392808853) - In Taylor v. City of Saginaw, et al., No. 17-2126 (6th Cir. 2019), the United States Court of Appeals for the Sixth Circuit held that the practice of “chalking” in which parking enforcement officers apply chalk to mark the tires of parked vehicles to track the duration of time for which those vehicles have been parked, constitutes a search under the...
+
+- [Jeep ducking](https://en.wikipedia.org/w/index.php?title=Jeep_ducking&oldid=1370566864) - Jeep ducking, also known as Duck Duck Jeep, is a custom among owners of Jeep vehicles in which they leave rubber ducks on other Jeeps, originally Wranglers, but now including all Jeep models.
+
 - [A.E.I.O.U.](https://en.wikipedia.org/w/index.php?title=A.E.I.O.U.&oldid=1367592414) - "A.E.I.O.U." (sometimes spelled A.E.I.O.V.) was a symbolic device coined by Emperor Frederick III (1415–1493) and historically used as a motto by the Habsburgs. One note in his notebook (discovered in 1666), though not in the same hand, explains it in German and Latin as "All the world is subject to Austria" (Alles Erdreich ist Oesterreich untertan ...
 
 - [Tesla Diner](https://en.wikipedia.org/w/index.php?title=Tesla_Diner&oldid=1378931597) - The Tesla Diner is a restaurant on Santa Monica Boulevard in Los Angeles operated by Tesla, Inc. It serves traditional American cuisine such as burgers, hot dogs, and French fries and includes a drive-in theater and 75 V4 Supercharger stalls. It opened on July 21, 2025.

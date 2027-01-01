@@ -1,4 +1,8 @@
 # wikipedia
+- [<i>Taylor v. City of Saginaw</i>](https://en.wikipedia.org/w/index.php?title=Taylor_v._City_of_Saginaw&oldid=1392808853) - In Taylor v. City of Saginaw, et al., No. 17-2126 (6th Cir. 2019), the United States Court of Appeals for the Sixth Circuit held that the practice of “chalking” in which parking enforcement officers apply chalk to mark the tires of parked vehicles to track the duration of time for which those vehicles have been parked, constitutes a search under the...
+
+- [Jeep ducking](https://en.wikipedia.org/w/index.php?title=Jeep_ducking&oldid=1370566864) - Jeep ducking, also known as Duck Duck Jeep, is a custom among owners of Jeep vehicles in which they leave rubber ducks on other Jeeps, originally Wranglers, but now including all Jeep models.
+
 - [A.E.I.O.U.](https://en.wikipedia.org/w/index.php?title=A.E.I.O.U.&oldid=1367592414) - "A.E.I.O.U." (sometimes spelled A.E.I.O.V.) was a symbolic device coined by Emperor Frederick III (1415–1493) and historically used as a motto by the Habsburgs. One note in his notebook (discovered in 1666), though not in the same hand, explains it in German and Latin as "All the world is subject to Austria" (Alles Erdreich ist Oesterreich untertan ...
 
 - [Tesla Diner](https://en.wikipedia.org/w/index.php?title=Tesla_Diner&oldid=1378931597) - The Tesla Diner is a restaurant on Santa Monica Boulevard in Los Angeles operated by Tesla, Inc. It serves traditional American cuisine such as burgers, hot dogs, and French fries and includes a drive-in theater and 75 V4 Supercharger stalls. It opened on July 21, 2025.

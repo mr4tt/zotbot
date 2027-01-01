@@ -1,4 +1,10 @@
 # news
+- [This Is What a Quantum Guitar Sounds Like](https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/) - A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.
+
+- [Some international artists are skipping U.S. tours. Others may follow suit](https://www.npr.org/2026/07/14/nx-s1-5783845/visa-process-artists-us) - The visa process for visiting artists has always been complicated and expensive. Under the current administration, it's gotten significantly worse.
+
+- [Teen Who Hacked CIA Director's Email Tells How He Did It](https://www.wired.com/2015/10/hacker-who-broke-into-cia-director-john-brennan-email-tells-how-he-did-it/) - The hacker who allegedly broke into CIA Director John Brennan's private AOL email account tells WIRED how he did it.
+
 - [A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover](https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover) - A conversation about the Skylink people mover train between a city attorney and a consultant was included in a legal battle between the airport and the project contractor.
 
 - [The Year Every Brand Promised to Solve Your Scrolling Problem](https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/) - In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?
